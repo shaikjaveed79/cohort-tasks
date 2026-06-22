@@ -1,0 +1,41 @@
+video{
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 100%;
+    object-fit: cover;
+}
+.content p{
+    font-family:Bebas Neue;
+    color: white;
+    box-shadow: rgba(0,0,0,0.5);
+    position: fixed;
+    top: 500px;
+     font-size: 50px;
+    /*
+    background-color: rgb(0, 0, 0); */
+    text-shadow: 5px 5px 5px black;
+    
+}
+.content{
+    background-color: aliceblue;}
+button{
+    background-color: rgb(255, 4, 4);
+    color: white;
+    position: absolute;
+    bottom: 80px;
+    left: 600px;
+    padding: 10px;
+    font-style: italic;
+    border-radius: 20px;
+    font-size: 20px;
+
+}
+button:hover{
+    background-color: #14b216;
+}
+main{
+    background-image: url(./bg.jpg);
+    z-index: 2;
+}

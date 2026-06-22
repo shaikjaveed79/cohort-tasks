@@ -1,0 +1,153 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Helvetica, sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  color: white;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  padding: 20px;
+  background: linear-gradient(to right bottom, rgb(26, 26, 26), rgb(36, 36, 36), black);
+}
+
+section {
+  height: 100%;
+  width: 400px;
+  background-color: black;
+  border-radius: 10px;
+  margin: auto auto;
+  position: relative;
+}
+
+.all-reels::-webkit-scrollbar {
+  display: none;
+}
+
+.all-reels {
+  height: 100%;
+  width: 100%;
+  overflow: auto;
+  scroll-behavior: smooth;
+  scroll-snap-type: y mandatory;
+}
+.all-reels .reel {
+  height: 100%;
+  scroll-snap-stop: always;
+  scroll-snap-align: start;
+  width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+  margin-bottom: 20px;
+}
+.all-reels .reel video {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.all-reels .reel .sound {
+  padding: 5px 10px;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 25px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  font-weight: 900;
+  border-radius: 0.99rem;
+  display: relative;
+  width: -moz-fit-content;
+  width: fit-content;
+  background-color: rgb(205, 204, 204);
+  border: 1px solid rgb(0, 0, 0);
+  border-radius: 50%;
+}
+.all-reels .reel .sound i {
+  pointer-events: none;
+}
+.all-reels .reel .sound button:active {
+  scale: 0.9;
+}
+.all-reels .reel .right {
+  width: 40px;
+  position: absolute;
+  right: 5%;
+  bottom: 12%;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  text-align: center;
+}
+.all-reels .reel .right div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 50px;
+  cursor: pointer;
+}
+.all-reels .reel .right h4 {
+  cursor: pointer;
+  pointer-events: none;
+}
+.all-reels .reel .right h4 .love {
+  color: red;
+}
+.all-reels .reel .right i {
+  font-size: 30px;
+  font-weight: 500;
+}
+.all-reels .reel .right h6 {
+  font-size: 15px;
+  pointer-events: none;
+  font-weight: 500;
+}
+.all-reels .reel .bottom {
+  padding: 30px 20px;
+  width: 100%;
+  position: absolute;
+  bottom: 0;
+  background: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.737));
+}
+.all-reels .reel .bottom .user {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 20px;
+}
+.all-reels .reel .bottom .user h4 {
+  font-size: 15px;
+  font-weight: 500;
+}
+.all-reels .reel .bottom .user button {
+  background-color: transparent;
+  padding: 5px;
+  font-size: 12px;
+  color: white;
+  font-weight: 500;
+  border-radius: 2px;
+  border: 1px solid white;
+}
+.all-reels .reel .bottom .user img {
+  height: 30px;
+  width: 30px;
+  border-radius: 50%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: top;
+     object-position: top;
+}
+.all-reels .reel .bottom h3 {
+  font-size: 20px;
+  font-weight: 500;
+}/*# sourceMappingURL=style.css.map */

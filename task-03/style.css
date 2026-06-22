@@ -1,0 +1,123 @@
+*{
+    padding: 0;
+    margin:0px;
+    font-family: class;
+    
+}
+a{
+    text-decoration: none;
+    margin-right:   5px;
+    padding: 15px 10px;
+    font-size: 25px;
+    color: black;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    margin: 10px auto;
+}
+.header p{
+    font-size: 45px;
+}
+h1{
+    font-size: 250px;
+    font-family: class;
+    font-weight: 350;
+    position: absolute;
+    left: 50px;
+    top:50px;
+}
+@font-face {
+    font-family: rom;
+    src: url(
+        ./Gattely\ DEMO.otf);
+}
+@font-face{
+    font-family: class;
+    src:url(./CormorantUnicase-Medium.ttf)
+}
+.imge{
+    width: 200px;
+    height: 300px;
+}
+.imge{
+    background-size: cover;
+    background-position: center;
+    
+}
+.i1{
+    background-image: url(./s1.webp);
+    position: absolute;
+    right: 80px;
+    top:170px;
+    transform: rotate(20deg);
+    border-radius: 40px;
+    box-shadow: 10px 5px 15px rgb(0, 0, 0);
+}.i2{
+    background-image: url(./s2.webp);
+    border-radius: 40px;
+    box-shadow: 10px 10px 15px black;
+    position: absolute;
+    right: 270px;
+    top: 50px;
+    transform: rotate(-5deg);
+
+}
+.i3{
+    background-image: url(./s3.jpg);
+    border-radius: 40px;
+    box-shadow: 10px 10px 20px rgb(0, 0, 0);
+    position: absolute;
+    right: 280px;
+    top:360px;
+    transform: rotate(10deg);
+}
+.i4{
+    background-image: url(./s4.webp);
+    border-radius: 40px;
+    height: 250px;
+    box-shadow: 5px 10px 20px rgb(0, 0, 0);
+    position: absolute;
+    right: 100px;
+    top: 450px;
+    transform: rotate(-12deg);
+}
+.leftinfo{
+    width: 500px;
+    position: absolute;
+    bottom: 100px;
+    left:70px;
+    font-size: 30px;
+}
+.leftinfo h2{
+    margin-bottom: 10px;
+    margin-top: 10px;
+    
+}
+.leftinfo p{
+    font-size: 25px;
+}
+body{
+    background-color: antiquewhite;
+}
+.footer{
+    display: flex;
+    justify-content: space-between;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    box-sizing: border-box;
+    padding-left:  50px;
+}
+#q{
+    font-family: rom;
+    font-size: 30px;
+    font: weight 0;
+    text-shadow: 2px 2px 40px rgb(6, 6, 6);
+}
+#w{
+    font-size: 30px;
+    font-family: rom;
+    text-shadow: 2px 2px 40px rgb(6, 6, 6);
+}

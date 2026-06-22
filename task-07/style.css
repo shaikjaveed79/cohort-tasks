@@ -1,0 +1,488 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Helvetica, sans-serif;;
+}
+html , body{
+    height: 100%;
+    width: 100%;
+}
+
+main{
+    display: grid;
+    width: 100%;
+    height: 100%;
+    /* background-color: black; */
+    grid-template-columns: 35% 1fr ;
+    grid-template-rows: 10% 1fr 1fr;
+    grid-template-areas: "header header"
+                         "aside section"
+                         "figure figure"
+                         "numbers numbers"
+                         "secondcard secondcard"
+                         "content content"
+                         "idcard idcard"
+                         "idcards02 idcards02"
+                         "thirdcard thirdcard"
+                         "fourthcard fourthcard"
+                         "fifthcard fifthcard"
+                         "lastbhai lastbhai";
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    color: black;
+    grid-area:header;
+    align-items: center;
+    padding: 10px;
+}
+.nav{
+    display: flex;
+    width: 33%;
+    font-size: 18px;
+    font-weight: 550;
+    justify-content: space-between;
+    align-items: center;
+    
+
+}
+.nav a{
+    text-decoration: none;
+    color: black;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.logo img{
+    height: 50%;
+    width: 80%;
+}
+.butt{
+    width: 15%;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+}
+.butt button{
+    padding: 10px;
+    font-size: 13px;
+    border-radius: 2rem;
+    font-weight: 600;
+}
+.butt button:nth-child(1){
+    background-color: transparent;
+    color: blue;
+    border: 2px solid blue;
+}
+.butt button:nth-child(2){
+    background-color: blue;
+    color: white;
+    border: 2px solid blue;
+}
+.dobut button:nth-child(2){
+    background-color: transparent;
+    color: blue;
+    border: 2px solid blue;
+}
+.dobut button:nth-child(1){
+    background-color: blue;
+    color: white;
+    border: 2px solid blue;
+}
+
+
+aside{
+    display: flex;
+    grid-area: aside;
+    font-size: 2rem;
+    padding-top: 85px;
+    padding-left: 20px;
+    background-color:#e5edff;
+
+}
+aside h1{
+    font-weight: 100;
+}
+section{
+       background-color:#e5edff;
+    grid-area: section;
+    font-size: 25px;
+    
+}
+section p{
+    margin-top: 85px;
+    width:99%;
+    color:rgb(104, 102, 102);
+}
+.dobut{
+    display: flex;
+
+    gap: 19px;
+}
+.dobut button{
+    font-size: 1rem;
+    padding: 20px 30px;
+    border-radius: 2rem;
+    margin-top: 1.4rem;
+    font-weight: 600;
+
+}
+figure{
+     background-color:#e5edff;
+    
+ 
+    grid-area: figure;
+}
+.heroimg{
+    margin-top: 1rem;
+    padding: 1rem;
+    padding-right: 30px;
+}
+.heroimg img{
+    height: 100%;
+    width: 100%;
+    border-radius: 2rem;
+    margin-bottom: 3.5rem;
+}
+.numbers{
+    height:30vh;
+    width: 100vw;
+    background-color: white;
+    display: flex;
+    padding: 6rem;
+    justify-content: space-between;
+    align-items: center;
+    
+    grid-area: numbers;
+}
+.numbers div{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    
+   
+    
+}
+.numbers h1{
+    font-size: 5rem;
+    font-weight: 400;
+}
+.secondcard{
+    height: 100vh;
+    width: 100vw;
+    padding: 3rem;
+    grid-area: secondcard;
+    display: flex;
+    background-color: #e5edff;
+
+}
+.secondcard img{
+    border-radius: 2.5rem;
+    height: 100%;
+}
+.info{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 2rem;
+    
+}
+.abbut button{
+    font-size: 1rem;
+    padding: 1rem 1.9rem;
+    border-radius: 2rem;
+    font-weight: 700;
+    background-color:transparent ;
+    color:rgb(104, 102, 102);
+    border-color:rgb(104, 102, 102);
+}
+.box01{
+    gap: 2rem;
+    display: flex;
+    flex-direction: column;
+    /* height: 70vh; */
+    font-size: 1.5rem;
+}
+.box01 p{
+    color:rgb(104, 102, 102);
+    
+}
+.content{
+    grid-area: content;
+    height: 20vh;
+    display: flex;
+    flex-direction: column;
+    padding: 2rem;
+    margin-bottom: 2rem;
+}
+.content .information{
+    display: flex;
+    justify-content: space-between;
+    padding: 2rem;
+}  
+.content .information h1{
+  width: 30vw;
+  font-size: 2rem;
+}
+
+.content .information p{
+  width: 50vw;
+  font-size: 1.5rem;
+  color: rgb(104, 102, 102);;
+}
+.cb{
+    margin-left: 2.2rem;
+}
+.idcards{
+   
+    height: 58vh;
+    grid-area: idcard;
+    margin-top: 2rem;
+    display: flex;
+    padding:0.8rem 1.2rem ;
+    gap: 0.8rem;
+}
+
+
+.card1 .upper{
+    gap: 2rem;
+    display: flex;
+    flex-direction: column;
+    font-size: 1.15rem;
+    
+}
+.upper h1{
+    color: rgb(238, 235, 235);
+    font-weight: 500;
+}
+.upper h3,.de{
+    color: #c4d2ff;
+}
+.card1{
+    background-color: rgba(11, 110, 223, 0.854);
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.lower{
+    font-size: 2rem;
+    color: white;
+}
+
+.cards{
+    width: 25vw;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    border-radius: 1.8rem;
+    height: 55vh;
+}
+.facecards img{
+    height: 100%;
+    width: 100%;
+  
+    object-fit: cover;
+    background-color: beige;
+}
+.facecards{
+    padding: 0;
+      overflow: hidden;
+      position: relative;
+}
+.faceid{
+    position:absolute;
+    background:linear-gradient(transparent,black);
+    bottom: 0%;
+    width: 100%;
+    height: 25%;
+    font-size: 1.3rem;
+    text-align: center ;
+    color: white;
+}
+.idcards02{
+    grid-area: idcards02;
+    margin-top: 0;
+}
+.thirdcard{
+    grid-area: thirdcard;
+    height: 100vh;
+    background-color: #e5edff;
+}
+.info02{
+    justify-content: start;
+    padding: 2rem;
+}
+.heading02{
+    display: flex;
+    justify-content: space-between;
+    /* margin-top: 2rem; */
+    font-size: 1.5rem;
+    padding: 1rem;
+}
+.heading02 h2{
+    width: 60vw;
+}
+.descrip02{
+    width:40vw;
+}
+.info02 .abbut{
+    margin-left: 1.3rem;
+}
+.chasma{
+    background-color:#e5edff;
+    display: flex;
+    gap: 10px;
+    height: 90vh;
+    padding: 2rem 2rem;
+  
+}
+.chasma .picc{
+    background-color: black;
+    height: 95%;
+    width: 50%;
+    border-radius: 2rem;
+    overflow: hidden;
+}
+.timelin{
+        background-color:#e5edff;
+      height: 95%;
+    width: 50%;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+    padding: 3rem;
+    font-size: 1.2rem;
+    
+}
+.chasma img{
+    width: 100%;
+    height: 100%;
+    
+}
+.t{
+    display: flex;
+    height: 15vh;
+    justify-content: center;
+    align-items: start;
+    gap:0.5rem;
+    flex-direction: column;
+}
+.timelin p{
+    color: rgb(112, 112, 112);
+    font-size: 1.3rem;
+}
+.fourthcard{
+    grid-area: fourthcard;
+    margin-top: 7rem;
+    padding: 7rem 2rem;
+    background-color: white;
+}
+.fifthcard{
+    grid-area: fifthcard;
+    display: flex;
+    justify-content: space-between;
+        padding: 3rem 2rem;
+    background-color: white;
+}
+/* .fourthcard img{
+    width: 50vw;
+    height: 90vh;
+} */
+.heading003{
+    display: flex;
+    justify-content: space-between;
+}
+.john {
+    display: flex;
+    gap:1.5rem;
+   
+}
+.john h3{
+    
+    font-weight: 100;
+    font-size: 1.5rem;
+}
+.fourthcard .box01{
+    justify-content: space-between;
+    height: 100vh;
+}
+.fifthcard .box01{
+    display: flex;
+    justify-content: space-around;
+
+}
+.fifthcard h2{
+    font-size:1.7rem ;
+    font-weight: 400;
+}
+.desc{
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+.solinks{
+    display: flex;
+    gap: 2rem;
+}
+.solinks div{
+    border-radius: 50%;
+    border:2px solid black;
+    padding: 0.7rem;
+}
+.lastbhai{
+    grid-area:lastbhai ;
+    height: 60vh;
+    width:100vw;
+    background-color: black;
+    color: white;
+}
+.linkcards{
+    display: flex;
+    padding:4rem;
+    font-size: 1.3rem;
+    font-weight: 500;
+}
+licr{
+    width: 25vw;
+    display: flex;
+    flex-direction: column;
+    gap:1.5rem;
+}
+licr .logo{
+    justify-content: start;
+}
+#sub{
+      padding: 10px;
+    font-size: 13px;
+    border-radius: 2rem;
+    font-weight: 600;
+    background-color: blue;
+    color: white;
+    border: 2px solid blue;
+    margin-top: 10px;
+}
+input{
+    border-radius: 2rem;
+    padding: 0.5rem;
+    border: 4px solid blue;
+    margin-top: 10px;
+}
+licr p{
+    font-size: 1rem;
+    color:rgb(213, 213, 211)
+}
+.fottt{
+    display:flex;
+    justify-content: space-between;
+    padding:0 8rem;
+}
+.fottt .solinks div{
+    border-color:white ;
+}

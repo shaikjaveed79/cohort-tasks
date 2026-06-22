@@ -1,0 +1,156 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Helvetica, sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  color: white;
+}
+main{
+  height:100%;
+  width: 100%;
+  padding: 20px;
+  
+  background: linear-gradient(to right bottom,rgb(26, 26, 26),rgb(36, 36, 36),black);
+}
+section{
+  height: 100%;
+  width: 400px;
+  background-color: black;
+  border-radius: 10px;
+  margin: auto auto;
+  // overflow: hidden;
+  position: relative;
+}
+.all-reels::-webkit-scrollbar{
+  display: none;
+}
+.all-reels{
+  height: 100%;
+  width: 100%;
+  // background-color: red;
+  overflow: auto;
+  scroll-behavior: smooth;
+  scroll-snap-type: y mandatory;
+  .reel{
+    height: 100%;
+    scroll-snap-stop:always ;
+    scroll-snap-align: start;
+    width: 100%;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    margin-bottom: 20px;
+    video{
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+    }
+    .sound {
+       
+        padding:5px 10px;
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        font-size: 25px;
+        font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        font-weight: 900;
+        border-radius: 0.99rem;
+        display: relative;
+        // pointer-events: null;
+        width: fit-content;
+        // color: aliceblue;
+        background-color:rgb(205, 204, 204);
+        border: 1px solid rgb(0, 0, 0);
+        border-radius: 50%;
+        i{
+          pointer-events: none;
+        }
+    
+    button:active{
+        scale: 0.9;
+    }
+    }
+    .right{
+      width:40px;
+      position: absolute;
+      right: 5%;
+      bottom: 12%;
+      // background: linear-gradient(to right,transparent,rgba(0, 0, 0, 0.2));
+      // transform: translate(100%);
+      padding: 30px;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      text-align: center  ;
+      div{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 50px;
+        cursor: pointer;
+      }
+      h4{
+        cursor: pointer;
+        pointer-events: none;
+        .love{
+          color: red;
+        }
+      }
+      i{
+        font-size: 30px;
+        font-weight: 500;
+      }
+      h6{
+        font-size:15px;
+        pointer-events: none;
+        font-weight: 500;
+      }
+    }
+    .bottom{
+      padding: 30px 20px;
+      width: 100%;
+      position:absolute;
+      bottom: 0;
+      background:linear-gradient(rgba(0, 0, 0, 0),rgba(0, 0, 0, 0.737)) ;
+      .user{
+        display: flex;
+        align-items: center;
+        gap: 13px;
+        margin-bottom: 20px;
+        h4{
+          font-size: 15px;
+          font-weight: 500;
+
+        }
+        button{
+          background-color: transparent;
+          padding: 5px ;
+          font-size: 12px;
+          color: white;
+          font-weight: 500;
+          // width: fit-content;
+          border-radius: 2px;
+          border: 1px solid white;
+        }
+        img{
+          height: 30px;
+          width: 30px;
+          border-radius: 50%;
+          object-fit: cover;
+          object-position: top;
+        }
+      }
+      h3{
+        font-size:20px ;
+        font-weight: 500;
+      }
+    }
+  }
+}

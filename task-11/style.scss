@@ -1,0 +1,685 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+html {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: rgb(239, 239, 239);
+    font-size: clamp(14px, 1vw, 18px);
+}
+
+body {
+    background-color: #121212;
+}
+
+@mixin flex-column($gap: 0rem) {
+    display: flex;
+    flex-direction: column;
+    gap: $gap;
+}
+
+section {
+    max-width: 2000px;
+}
+
+main {
+    width: 100%;
+    @include flex-column(0rem);
+    align-items: center;
+    nav{
+        display: flex;
+        // justify-content: space-between;
+        width: 100%;
+        align-items: center;
+        padding:  1rem;
+        .left,.right{
+            width: 50%;
+        }
+        .left{
+            h2{
+                font-weight: 400;
+            }
+        }
+        .right{
+            display: flex;
+            flex-direction: row;
+            gap: 2rem;
+            .ele1,.ele2{
+                width: 50%;
+            }
+               .ele1,.ele2 {
+                button {
+                    width: fit-content;
+                    border: none;
+                    background-color: #1e1e1e;
+                    font-size: 1rem;
+                    color: white;
+                    text-transform: uppercase;
+                    padding: 0.7rem 1.5rem;
+                    border-radius: 0.5rem;
+                }
+        }
+    }}
+    section.view1 {
+        width: 100%;
+        @include flex-column(1rem);
+        padding: 1rem;
+
+        .top {
+            width: 100%;
+
+            img {
+                width: 100%;
+                border-radius: 0.7rem;
+            }
+        }
+
+        .bottom {
+            background-color: #1e1e1e;
+            border-radius: 0.7rem;
+            padding: 1.9rem;
+            @include flex-column(4rem);
+
+            .text {
+                @include flex-column(0.7rem);
+                padding-right: 2rem;
+
+                h1 {
+                    font-weight: 400;
+                    font-size: 2.4rem;
+                    text-transform: uppercase;
+                }
+
+                p {
+                    font-weight: 100;
+                    font-size: 1.5rem;
+                    opacity: 0.6;
+                    line-height: 1.5;
+                }
+
+                button {
+                    width: fit-content;
+                    border: none;
+                    outline: none;
+                    padding: 0.7rem 1rem;
+                    border-radius: 0.5rem;
+                }
+            }
+        }
+    }
+
+    section.view2 {
+        @include flex-column(2.5rem);
+        width: 100%;
+        padding: 1rem;
+
+        .top,
+        .bottom {
+            display: flex;
+            justify-content: space-around;
+            width: 100%;
+
+            .element {
+                text-align: center;
+                @include flex-column(0.2rem);
+
+                h2 {
+                    font-size: 3rem;
+                    font-weight: 300;
+                }
+
+                small {
+                    opacity: 0.6;
+                }
+            }
+        }
+    }
+
+    section.view3,
+    section.view4 {
+        width: 100%;
+        @include flex-column(1rem);
+        padding: 1rem;
+
+        .top {
+            width: 100%;
+
+            img {
+                width: 100%;
+                border-radius: 0.7rem;
+            }
+        }
+
+        .bottom {
+            background-color: #1e1e1e;
+            border-radius: 0.7rem;
+            padding: 1.9rem;
+            @include flex-column(4rem);
+
+            .text {
+                @include flex-column(0.7rem);
+                padding-right: 2rem;
+
+                h1 {
+                    font-weight: 400;
+                    font-size: 2.4rem;
+                    text-transform: uppercase;
+                }
+
+                p {
+                    font-weight: 100;
+                    font-size: 1.3rem;
+                    opacity: 0.6;
+                    line-height: 1.5;
+
+                }
+
+
+
+            }
+        }
+
+    }
+
+    section.view5 {
+        @include flex-column(0rem);
+        gap: 1.5rem;
+        width: 100%;
+        padding: 1rem;
+        .cards{
+            @include flex-column(0.8rem)
+        }
+        .head {
+            padding: 0 1.4rem;
+            font-size: 1.6rem;
+
+            h2 {
+                font-weight: 500;
+            }
+        }
+
+        .card {
+            border-radius: 0.7rem;
+            width: 100%;
+            background-image: url(./image4.webp);
+            aspect-ratio: 1/1;
+            background-size: cover;
+
+            @include flex-column(0);
+            justify-content: space-between;
+            padding: 1rem;
+
+            .icon,
+            .bottom {
+                background-color: rgba(80, 80, 80, 0.375);
+                backdrop-filter: blur(5px);
+                border: 1px solid white;
+                border-radius: 0.7rem;
+                padding: 0.5rem;
+            }
+
+            .top {
+                display: flex;
+                gap: 1rem;
+                justify-content: flex-end;
+            }
+
+            .icon {
+                width: fit-content;
+                border-radius: 50%;
+
+            }
+
+            .bottom {
+                display: flex;
+                justify-content: space-between;
+                padding: 1.5rem 1rem;
+
+                p {
+                    text-transform: uppercase;
+                }
+            }
+        }
+
+        .card:nth-child(2) {
+            background-image: url(./image5.webp);
+        }
+
+        .card:nth-child(3) {
+            background-image: url(./image6.webp);
+        }
+    }
+
+    section.view6 {
+        width: 100%;
+    @include flex-column(0.5rem);
+        padding: 1rem;
+
+        .top {
+            width: 100%;
+
+            img {
+                width: 100%;
+                border-radius: 0.7rem;
+            }
+        }
+
+        .bottom {
+            background-color: #1e1e1e;
+            border-radius: 0.7rem;
+            padding: 1.9rem;
+            @include flex-column(4rem);
+
+            .text {
+                @include flex-column(0.7rem);
+                padding-right: 1rem;
+
+                h1 {
+                    font-weight: 400;
+                    font-size: 2.4rem;
+                    text-transform: uppercase;
+                }
+
+                p {
+                    font-weight: 100;
+                    font-size: 1.5rem;
+                    opacity: 0.6;
+                    line-height: 1.5;
+                    text-transform: uppercase;
+                }
+
+
+            }
+
+            button {
+                width: fit-content;
+                border: none;
+                outline: none;
+                padding: 0.7rem 1rem;
+                border-radius: 0.5rem;
+            }
+        }
+    }
+
+    section.view7 {
+
+
+        padding: 1rem;
+        width: 100%;
+        color: black;
+
+        .text {
+            background-color: #cebd63;
+            border-radius: 0.7rem;
+            width: 100%;
+            padding: 2.2rem;
+            @include flex-column(1.5rem);
+
+            p {
+                text-transform: uppercase;
+                font-weight: 400;
+            }
+
+            h1 {
+                font-size: 3rem;
+                font-weight: 350;
+                text-transform: uppercase;
+            }
+        }
+
+        .bottom {
+            button {
+                padding: 1rem 2rem;
+                background-color: black;
+                color: white;
+                border-radius: 0.7rem;
+                width: 100%;
+                font-size: 1.15rem;
+                font-weight: 300;
+            }
+        }
+    }
+
+    section.view8 {
+        padding: 1rem;
+        width: 100%;
+        @include flex-column(1.15rem);
+        .element {
+            background-color: #1e1e1e;
+            border-radius: 0.7rem;
+            width: 100%;
+            padding: 2rem;
+            @include flex-column(4rem);
+            justify-content: space-between;
+
+            .top {
+                font-size: 1.5rem;
+                opacity: 0.7;
+            }
+
+            .bottom {
+
+                .icon {
+                    width: fit-content;
+                    border-radius: 50%;
+                    // font-size: 2rem;
+
+                    border: 1px solid rgb(99, 98, 98);
+                    padding: 0.7rem;
+                }
+
+                display: flex;
+                justify-content: flex-start;
+                gap: 1rem;
+
+            }
+
+        }
+        .cm{
+            @include flex-column(1rem)
+        }
+        .contain {
+            background-color: #1e1e1e;
+            border-radius: 0.7rem;
+            width: 100%;
+            padding: 2rem 2rem;
+            @include flex-column(3rem);
+            justify-content: space-between;
+
+            .box1 {
+                @include flex-column(1.5rem);
+                
+                    h1{
+                        font-weight: 400;
+                        font-size: 1.7rem;
+                        text-transform: uppercase;
+                    }
+                    p{
+                        opacity: 0.7;
+                        text-transform: uppercase;
+                        font-weight: 500;
+                    }
+                button {
+                    padding: 1rem 1.5rem;
+                    background-color: #cebd63;
+                    color: rgb(0, 0, 0);
+                    border-radius: 0.7rem;
+                    // width: 70%;
+                    font-size: 1.1rem;
+                    font-weight: 300;
+                }
+            }
+        }
+        .contain1{
+            background-color: #1e1e1e;
+            border-radius: 0.7rem;
+            width: 100%;
+            padding: 1.5rem;
+            @include flex-column(3rem);
+            justify-content: space-between;
+           .top{
+            width: 100%;
+             p{
+                font-size: 1.2rem;
+                text-align: center;
+                text-transform: uppercase;
+                color: rgb(145, 145, 145);
+                a{
+                    color: white;
+                    text-decoration: none;
+                    
+
+                }
+            }
+           }
+           .bottom{
+                 button {
+                    padding: 0 1.5rem;
+                    background-color:transparent;
+                    color: rgb(255, 255, 255);
+                    text-transform: uppercase;
+                    border: none;
+                    width: 100%;
+                    font-size: 1rem;
+                    text-align: center;
+                    font-weight: 300;
+                }
+           }
+    }
+
+    
+         
+    }
+}
+
+
+
+
+@media(min-width:991px) {
+    main {
+        nav{
+            .right{
+                justify-content: end;
+                .ele1,.ele2{
+                    width: fit-content;
+                }
+            }
+        }
+        section.view1 {
+            flex-direction: row;
+            padding: 1rem 1rem;
+
+            .top,
+            .bottom {
+                width: 50%;
+
+                img {
+                    height: 100%;
+                }
+            }
+
+            .bottom {
+                justify-content: space-between;
+                padding: 3rem;
+
+                .text {
+                    gap: 1.5rem;
+                    padding-right: 4rem;
+
+                    h1 {
+                        font-size: 3.5rem;
+
+                    }
+
+                    p {
+
+                        font-size: 1.5rem;
+                    }
+                }
+            }
+        }
+
+        section.view2 {
+            flex-direction: row;
+            padding: 1rem 1rem;
+        }
+
+        section.view3,
+        section.view4 {
+            flex-direction: row-reverse;
+            padding: 1rem 1rem;
+
+            .top,
+            .bottom {
+                width: 50%;
+
+                img {
+                    height: 100%;
+                }
+            }
+
+            .bottom {
+                justify-content: space-between;
+                padding: 3rem;
+
+                .paragraphs {
+                    gap: 2rem;
+                    display: flex;
+
+                    p {
+                        font-size: 1.2rem;
+                    }
+                }
+            }
+
+            .bottom>p {
+
+                text-transform: uppercase;
+
+            }
+        }
+
+        section.view4 {
+            flex-direction: row;
+        }
+
+        section.view5 {
+            .cards {
+                display: flex;
+                flex-direction: row;
+                gap: 1rem;
+            }
+        }
+
+        section.view6 {
+            flex-direction: row;
+            padding: 1rem 1rem;
+
+            .top,
+            .bottom {
+                width: 50%;
+
+                img {
+                    height: 100%;
+                }
+            }
+
+            .bottom {
+                justify-content: space-between;
+                padding: 4.2rem;
+
+                .text {
+                    gap: 0.2rem;
+                    padding-right: 3.5rem;
+
+                    h1 {
+                        font-size: 3.2rem;
+
+                    }
+
+                    p {
+
+                        font-size: 1.5rem;
+                        text-transform: uppercase;
+                    }
+                }
+            }
+        }
+
+        section.view7 {
+
+            .text {
+                display: flex;
+                justify-content: space-between;
+                flex-direction: row;
+                padding: 4rem;
+                width: 100%;
+
+                .top {
+                    width: 65%;
+
+                    p {
+                        font-weight: 500;
+                    }
+
+                    h1 {
+                        font-size: 5rem;
+                    }
+                }
+
+                .bottom {
+                    width: 15%;
+                    @include flex-column(0rem);
+                    justify-content: flex-end;
+
+                    .button {
+                        padding: 1rem 0.5rem;
+                        font-size: 0.5rem;
+                    }
+                }
+            }
+        }
+        section.view8{
+           display: flex;
+           width: 100%;
+           flex-direction: row;
+           .element{
+                width: 20%;
+           }
+           .cm{
+            width:80% ;
+            .contain{
+                flex-direction: row;
+                padding: 4rem 0rem;
+
+                justify-content: space-around;
+
+                
+                }
+            }
+           }
+
+        }
+        
+
+    }
+@media (min-width: 479px) and (max-width: 990px){
+    main{
+         nav{
+            .right{
+                justify-content: end;
+                .ele1,.ele2{
+                    width: fit-content;
+                }
+            }
+        }
+        section.view5{
+            width: 100%;
+        .cards{
+            flex-wrap: wrap;
+            flex-direction: row;
+            width: 100%;
+            .card{
+                width: 49%;
+                
+            }
+        }
+    }
+       section.view8{
+        .cm{
+            .contain{
+                flex-direction: row;
+            }
+        }
+       }
+    }
+    
+}

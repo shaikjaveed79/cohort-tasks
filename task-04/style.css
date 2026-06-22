@@ -1,0 +1,190 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: seb;
+}
+html , body{
+    height: 100%;
+    width: 100%;
+}
+.nav{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    background-color: aliceblue;
+    font-size: 18px;
+    padding: 15px;
+    position: sticky;
+    top:0%;
+
+
+}
+/* body{
+    background-color: rgb(181, 183, 185);
+} */
+@font-face {
+    font-family: seb;
+    src: url(./apple.woff2);
+}
+
+.cen1{
+    background-image: url(./hero_iphone_17_pro__bknyzxfk2agi_largetall_2x.jpg);
+    height: 70vh;
+    background-size:cover ;
+    background-position: center;
+    color: white;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    
+    padding: 30px;
+    
+}
+.cen1 h1{
+    font-size: 48px;
+    font-weight: 900;
+}
+.cen1 h2{
+    font-weight: 300;
+    text-align: center;
+}
+.links button{
+  
+    background-color: #4472ee;
+    padding: 13px 25px;
+    border-radius: 50PX;
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    border: 2px solid #4472ee;
+}
+ .links .buy{
+    color: #4472ee;
+    border: 2px solid #4472ee;
+    background-color: transparent;
+}
+.links{
+    display: flex;
+    gap: 18px;
+    padding-top: 18px;
+}
+.nav a{
+    text-decoration: none;
+    color: black;
+}
+.cen2{
+    background-image: url(./hero_iphone_air__0gxyavihpiqu_largetall_2x.jpg);
+    color: black;
+
+}
+.cne2 h1{
+    font-size: 2rem;
+}
+.cen2 h2{
+    width: 25%;
+    
+}
+.box1{
+    height:55vh;
+    width: 100vw;
+    display: flex;
+    gap: 12px;
+    margin-bottom: 10px;
+    
+}
+.left{
+    width:50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: top;
+    align-items: center;
+    padding-top: 10px;
+    height: 100%;
+    background-image: url(./promo_iphone_17__bhofuohbsu3m_large_2x.jpg);
+    background-size:  cover;
+    background-position: center;
+    /* gap: 15px; */
+    
+}
+.left h1{
+    font-size:40px;
+}
+.left h2{
+    font-weight: 300;
+}
+.right{
+    background-image: url(./promo_airpodspro_3__f6xmza7bglei_large_2x.jpg);
+
+}
+.right h2{
+    width: 60%;
+    text-align: center;
+}
+.box2 .left{
+    background-image: url(./promo_apple_watch_series_11__b63hxviqvonm_large_2x.jpg);
+    padding-top: 40px;
+}
+.box2 .left h1{
+    font-size: 33px;
+}
+.box2 .right{
+    background-image: url(./promo_apple_watch_se_3__fz5y29qx5mmy_large_2x.jpg);
+    justify-content: end;
+    padding-bottom: 20px;
+}
+.box3 .left{
+    background-image: url(./promo_apple_watch_ultra3__bwvslhbxx99e_large_2x.jpg);
+    color: white;
+    padding-top: 20px;
+    
+}
+.box3 h1{
+    font-size: 30px;
+}
+.box3 .right{
+    background-image: url(./promo_iphone_tradein__bugw15ka691e_large_2x.jpg);
+    color: black;
+    padding-top: 30px;
+}
+.first{
+    width:18vw;
+    gap: 5px;
+    display: flex;
+    flex-direction: column;
+    font-size: 15px;
+}
+.downnav{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding: 40px;
+    background-color: #f5f5f7;
+}
+.first  ul li{
+    list-style-type: none;
+    font-weight: 300;
+    color:#7a7a7b;
+}
+hr{
+    height: 0.2px;
+    background-color: black;
+}
+.footer{
+    height: 75px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    color: #86868b;
+    font-size: 12px;
+}
+.lb{
+    display: flex;
+    gap: 10px;
+}
+ .footer a{
+    text-decoration: none;
+    color: #86868b;`
+}

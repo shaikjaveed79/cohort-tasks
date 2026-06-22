@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+main {
+    display: grid;
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    grid-template-rows:repeat(3,1fr);
+    grid-template-columns: 0.6fr 1fr 0.6fr;
+    grid-template-areas: "top-left top-center top-right"
+        "top-left top-center top-right"
+        "bottom-left bottom-left top-right";
+}
+main div{
+    
+    border-radius: 1.5rem
+}
+.top-left {
+    grid-area: top-left;
+    
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+
+.top-left .lt {
+    height: 65%;
+    
+    
+}
+.top-left .lb {
+    height: 35%;
+   
+    border-radius: 1.5rem
+}
+
+.top-center {
+    grid-area: top-center;
+    
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+       padding: 1rem;
+}
+.top-center .ct{
+    height: 40%;
+    width: 100%;
+    
+    display: flex;
+    gap: 0.9rem;
+}
+.top-center .ct img{
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+  
+}
+
+ .ctl,.ctr{
+    width: 50%;
+   
+}
+
+.top-center .cb{
+    height: 60%;
+    width: 100%;
+    
+}
+
+.top-right {
+    grid-area: top-right;
+    
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+       padding: 1rem;
+}
+
+.bottom-left {
+    grid-area: bottom-left;
+   
+    display: flex;
+    gap: 0.8rem;
+       padding: 1rem;
+}
+.bl1,.bl2{
+    width: 50%;
+    
+}
+.r1,.r2{
+    height: 50%;
+   
+}
+div{
+    overflow: hidden;
+}
+div img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: top;
+}
+
+.cb img{
+    object-position:center ;
+}

@@ -1,0 +1,26 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:100vh;
+    width: 100vw;
+}
+.container{
+    border: 2px solid black ;
+    border-radius: 2rem;
+    padding: 2rem;
+    
+}
+h1{
+    text-align: center;
+    font-size: 5vw;
+}
+button{
+    padding: 0.5rem 1rem;
+    font-size: 2vw;
+    border-radius: 1.5rem;
+    background-color: black;
+    color: white;
+    border: 2px solid red;
+    
+}

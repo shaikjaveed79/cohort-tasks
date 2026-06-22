@@ -1,0 +1,64 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html , body{
+    height: 100%;
+    width: 100%;
+}
+.container{
+    width: 100vw;
+    height: 50vw;
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+    justify-content: center;
+    align-items: center;
+
+}
+.box{
+    width: 15rem;
+    height: 15rem;
+    border-radius: 0.7rem;
+    border:4px solid rgb(0, 0, 0);
+    background-color: rgba(0, 128, 0, 0.792);
+}
+button{
+    outline: none;
+    padding: 1rem 1.5rem;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    background-color: black;
+    color: white;
+}
+button:active{
+    scale: 0.90;
+}
+.box2{
+     width: 100vw;
+    height: 80vw;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+     background: radial-gradient(circle at center, #F7BA2C 0%, #B84FCE 50%, #432371 100%);
+     
+}
+.top{
+     width: 15rem;
+    height: 15rem;
+    border-radius: 0.9rem;
+    border:4px solid #0c0c0c;
+      box-shadow: 
+    0 0 15px 5px rgba(52, 156, 191, 0.7), /* Bright blue blur */
+    0 0 30px 10px rgba(0, 191, 255, 0.3) inset; /* Subtle inner glow */
+
+    background-image: url(./mainimg.jpg);
+    background-size: cover;
+}
+.bottom{
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
