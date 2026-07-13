@@ -28,7 +28,6 @@ html, body {
 .container .bottom {
   display: flex;
   align-items: center;
-  justify-content: space-between;
 }
 .container .bottom h3 {
   font-size: 1rem;
@@ -45,6 +44,9 @@ html, body {
 }
 .container .bottom button:active {
   scale: 0.9;
+}
+.container .bottom {
+  justify-content: space-between;
 }
 .container .box {
   width: 250px;

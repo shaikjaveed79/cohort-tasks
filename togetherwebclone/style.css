@@ -378,13 +378,15 @@ main section.view5 .container .gb8 {
   }
   main section.view1 .bottom {
     position: relative;
-    display: flex;
-    justify-content: center;
-    flex-direction: row;
   }
   main section.view1 .bottom .videowrap {
     width: 85%;
     position: absolute;
+  }
+  main section.view1 .bottom {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
   }
   main section.view1 .bottom .back {
     display: flex;

@@ -71,10 +71,6 @@ body .wrapper header .keys-checkbox input:checked::before {
   left: 35px;
   background: #fff;
 }
-body .wrapper .piano-keys {
-  display: flex;
-  margin-top: 40px;
-}
 body .wrapper .piano-keys span {
   position: absolute;
   bottom: 20px;
@@ -94,6 +90,10 @@ body .wrapper .piano-keys .key {
   text-transform: uppercase;
   cursor: pointer;
   position: relative;
+}
+body .wrapper .piano-keys {
+  display: flex;
+  margin-top: 40px;
 }
 body .wrapper .piano-keys .black {
   width: 44px;

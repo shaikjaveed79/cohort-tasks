@@ -1,0 +1,107 @@
+@font-face {
+    font-family: light;
+    src: url(./Aeonik-Light.ttf);
+}
+@font-face {
+    font-family: normal;
+    src: url(./Aeonik-Regular.ttf);
+}
+@font-face {
+    font-family: bold;
+    src: url(./Aeonik-Bold.ttf);
+}
+:root{
+    --pri:#FCDEC0;
+    --sec:#7D5A50;
+    --tri1:#E5B299;
+    --tri2:#B4846C; 
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:normal;
+    color: var(--pri);
+
+
+}
+html, body{
+    height: 100%;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+}
+.main{
+    height:100%;
+    width: 100%;
+    background-color:var(--tri2);
+}
+nav {
+//   position: ;
+  width: 100%;
+  height: 60px;
+  background-color: var(--tri2);
+}
+
+section.allelems {
+  display: flex;
+  background-color: var(--tri1);
+  height: 100%;
+  width: 100%;
+  padding: 40px;
+  padding-top: 30px;
+  gap: 0px;
+  flex-wrap: wrap;
+  position: absolute;
+  align-items: flex-start;
+  justify-content: space-between;
+   .elem {
+    width: 280px;
+    height: 280px;
+    border-radius: 15px;
+    position: relative;
+    // padding:30px 40px;
+    font-size: 20px;
+    transition: all ease 0.2s;
+    
+    cursor: pointer;
+    box-shadow: 5px 5px 20px var(--tri2);
+    overflow: hidden;
+    background-color: var(--pri);
+
+    img{
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+    }
+    h2{
+        position: absolute;
+        bottom: 5%;
+        right: 4.5%;
+        color: white;
+    }
+  }
+  .elem:active{
+        scale:0.9;
+
+    }
+  
+}
+.fullelem{
+    height: 100%;
+    width: 100%;
+    background-color: #381c0a;
+    padding: 40px;
+    font-size: 20px;
+    display :none;
+    position: absolute;
+}
+.back{
+    position: absolute;
+    right: 5%;
+    background-color: red;
+    border-radius: 10%;
+    padding: 8px 10px;
+    border: none;
+    font-size: 15px;
+    font-weight: 600;
+}
